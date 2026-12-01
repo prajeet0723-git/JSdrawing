@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    {% load static %}
+
+    <title>JavaScript Drawing Application</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <h1>JavaScript Drawing Application</h1>
+
+    <label>Select Shape:</label>
+
+    <select id="shape">
+        <option value="line">Line</option>
+        <option value="rectangle">Rectangle</option>
+        <option value="circle">Circle</option>
+    </select>
+
+    <br><br>
+
+    <canvas id="drawingCanvas" width="800" height="500">
+    </canvas>
+
+    <script src="{% static 'js/script.js' %}"></script>
+
+</body>
+</html>
+
+

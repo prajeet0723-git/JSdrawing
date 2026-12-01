@@ -1,0 +1,28 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+    margin: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+label {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+select {
+    padding: 8px;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+canvas {
+    background-color: white;
+    border: 2px solid black;
+    cursor: crosshair;
+}
